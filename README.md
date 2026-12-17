@@ -42,7 +42,3 @@ This sample code is not a Velotic product, is not supported by Velotic, and has 
 ## License
 Licensed under the MIT License (see LICENSE). Copyright © 2026 InnovatePro Management USA LLC d/b/a Velotic.
 <!-- VELOTIC-LEGAL-END -->
-
-I acknowledge that I am not entitled to support assistance with respect to the software, and Velotic will have no obligation to maintain the software or provide bug fixes or security patches or new releases.
-
-The software is provided “As Is” and with no warranty, indemnitees or guarantees whatsoever, and Velotic will have no liability whatsoever with respect to the software, including with respect to any intellectual property infringement claims or security incidents or data loss.
